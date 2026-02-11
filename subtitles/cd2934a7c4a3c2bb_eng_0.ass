@@ -1,0 +1,524 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.59,0:00:09.72,Default,,0,0,0,,Whoa—life whirls in\Nfickle three-day bursts
+Dialogue: 0,0:00:09.72,0:00:12.64,Default,,0,0,0,,If you’re in trouble,\Njust call my name
+Dialogue: 0,0:00:25.03,0:00:30.70,Default,,0,0,0,,Every soul conceals\Na midnight in its depths
+Dialogue: 0,0:00:30.70,0:00:34.62,Default,,0,0,0,,Buried farther —\Ndeeper than deep
+Dialogue: 0,0:00:34.66,0:00:36.45,Default,,0,0,0,,Still we wait for\Na shard of light
+Dialogue: 0,0:00:36.50,0:00:39.38,Default,,0,0,0,,I hurl my whole\Nheart into the fight
+Dialogue: 0,0:00:39.37,0:00:42.50,Default,,0,0,0,,Yet the neighbor’s grass\Nkeeps glowing greener
+Dialogue: 0,0:00:42.50,0:00:48.30,Default,,0,0,0,,I stifle a sneeze at the\Ngulf of dream and real
+Dialogue: 0,0:00:49.68,0:00:52.02,Default,,0,0,0,,Time—only time—
+Dialogue: 0,0:00:52.72,0:00:54.51,Default,,0,0,0,,slips quietly away
+Dialogue: 0,0:00:55.76,0:00:59.97,Default,,0,0,0,,How do I escape\Nthis maze of pain?
+Dialogue: 0,0:01:01.02,0:01:02.56,Default,,0,0,0,,My condolences, friend
+Dialogue: 0,0:01:03.40,0:01:05.44,Default,,0,0,0,,I just long to taste happiness
+Dialogue: 0,0:01:05.48,0:01:07.90,Default,,0,0,0,,Even caked in mud,\Nstill seeking love
+Dialogue: 0,0:01:07.90,0:01:11.24,Default,,0,0,0,,Whoa—no room for sorrow here!
+Dialogue: 0,0:01:11.28,0:01:14.20,Default,,0,0,0,,Hate and\Nhurt—Oppekeppe, be gone!
+Dialogue: 0,0:01:14.20,0:01:18.25,Default,,0,0,0,,By the gods, may\Neveryone touch delight
+Dialogue: 0,0:01:18.25,0:01:19.79,Default,,0,0,0,,Reach out your hand
+Dialogue: 0,0:01:19.83,0:01:22.58,Default,,0,0,0,,Let’s sing of a world like that
+Dialogue: 0,0:01:22.75,0:01:26.96,Default,,0,0,0,,I want to become\Nsomebody’s spark of hope
+Dialogue: 0,0:01:32.26,0:01:35.10,Default,,0,0,0,,And meet the you I’ve yet to see
+Dialogue: 0,0:01:36.68,0:01:38.22,Default,,0,0,0,,[Episode 8: Mermaid sama]
+Dialogue: 0,0:01:38.22,0:01:41.10,Default,,0,0,0,,He's gotten pretty weak, and\Nhis mind’s not all there anymore.
+Dialogue: 0,0:01:41.94,0:01:45.24,Default,,0,0,0,,You overheard me talking to\NMagi-kun the other day, right?
+Dialogue: 0,0:01:45.52,0:01:48.57,Default,,0,0,0,,It was you who\Nhelped him, right?
+Dialogue: 0,0:01:50.15,0:01:51.23,Default,,0,0,0,,And I think the professor even\Nwrote about it in one of his novels.
+Dialogue: 0,0:01:51.24,0:01:52.41,Default,,0,0,0,,[While saying this, the small private said\Nthat if he were to dip the fruit he had
+Dialogue: 0,0:01:52.40,0:01:53.40,Default,,0,0,0,,taken from the south into the water, it\Nwould be seen as a way to help the people.]
+Dialogue: 0,0:01:54.20,0:01:55.33,Default,,0,0,0,,He’s still alive?
+Dialogue: 0,0:01:55.74,0:01:59.79,Default,,0,0,0,,Looking back, Grandpa used to\Nsay some weird stuff now and then.
+Dialogue: 0,0:02:00.29,0:02:04.59,Default,,0,0,0,,Yaeko, we shouldn't go near\Nthe ocean now. We’ll get pulled in.
+Dialogue: 0,0:02:04.75,0:02:07.67,Default,,0,0,0,,I figured he was just a superstitious\Nold man from the countryside.
+Dialogue: 0,0:02:08.17,0:02:11.72,Default,,0,0,0,,Mogura-san, you said it\Ntoo— you got too involved.
+Dialogue: 0,0:02:11.92,0:02:14.13,Default,,0,0,0,,And now, we can\Nall see things too.
+Dialogue: 0,0:02:14.51,0:02:17.01,Default,,0,0,0,,But getting involved\Nmeans a lot of things, right?
+Dialogue: 0,0:02:18.56,0:02:22.06,Default,,0,0,0,,Like friendship or helping\Neach other out. That kind.
+Dialogue: 0,0:02:22.39,0:02:23.89,Default,,0,0,0,,It depends on\None’s potential too.
+Dialogue: 0,0:02:24.52,0:02:28.82,Default,,0,0,0,,So if Grandpa could see\Nthem, it wouldn't be that strange.
+Dialogue: 0,0:02:29.27,0:02:30.94,Default,,0,0,0,,Would you be\Nwilling to meet him?
+Dialogue: 0,0:02:33.07,0:02:36.66,Default,,0,0,0,,Lately, he’s been remembering\Nold stuff better than the present.
+Dialogue: 0,0:02:36.82,0:02:37.03,Default,,0,0,0,,[Red Panda]
+Dialogue: 0,0:02:37.03,0:02:40.16,Default,,0,0,0,,[Red Panda]\NHauling wood and setting up camp again today, huh?
+Dialogue: 0,0:02:40.16,0:02:41.79,Default,,0,0,0,,[Red Panda]
+Dialogue: 0,0:02:41.79,0:02:44.00,Default,,0,0,0,,[Red Panda]\NI’m too small for this. I get tired fast.
+Dialogue: 0,0:02:44.00,0:02:45.17,Default,,0,0,0,,[Red Panda]
+Dialogue: 0,0:02:45.17,0:02:47.38,Default,,0,0,0,,[Red Panda]\NGrandpa, you don’t have to do that anymore.
+Dialogue: 0,0:02:47.38,0:02:47.63,Default,,0,0,0,,[Red Panda]
+Dialogue: 0,0:02:47.63,0:02:48.67,Default,,0,0,0,,[Red Panda]\NLet’s eat donuts.
+Dialogue: 0,0:02:48.67,0:02:48.71,Default,,0,0,0,,[Red Panda]
+Dialogue: 0,0:02:49.00,0:02:52.00,Default,,0,0,0,,Where’d the other newbies\Ngo? Kohei’s gonna be mad.
+Dialogue: 0,0:02:52.01,0:02:54.14,Default,,0,0,0,,He’s gonna give 'em an earful.
+Dialogue: 0,0:02:55.22,0:02:57.14,Default,,0,0,0,,Maybe it’s selfish of me, but...
+Dialogue: 0,0:02:57.89,0:02:58.89,Default,,0,0,0,,I want you to meet him.
+Dialogue: 0,0:03:00.31,0:03:03.11,Default,,0,0,0,,Or maybe I just really\Nwanna see it happen. Sorry.
+Dialogue: 0,0:03:04.81,0:03:07.19,Default,,0,0,0,,Would it be too dangerous?
+Dialogue: 0,0:03:07.69,0:03:11.40,Default,,0,0,0,,Also, the seafood in my hometown\Nis all-you-can-eat and delicious.
+Dialogue: 0,0:03:11.90,0:03:13.11,Default,,0,0,0,,I’m in!
+Dialogue: 0,0:03:13.28,0:03:15.28,Default,,0,0,0,,I want to go, but\Nthere's one issue.
+Dialogue: 0,0:03:16.11,0:03:16.94,Default,,0,0,0,,No money.
+Dialogue: 0,0:03:17.36,0:03:18.49,Default,,0,0,0,,I’ll pay for it.
+Dialogue: 0,0:03:18.95,0:03:21.24,Default,,0,0,0,,I can’t let a student\Ncover my travel expenses.
+Dialogue: 0,0:03:21.83,0:03:24.33,Default,,0,0,0,,What about the\Nmeals I paid for? Huh?
+Dialogue: 0,0:03:25.00,0:03:26.50,Default,,0,0,0,,Guess I’ll have to\Nuse my last resort.
+Dialogue: 0,0:03:28.00,0:03:29.17,Default,,0,0,0,,We’ll mooch off Toshiro.
+Dialogue: 0,0:03:29.67,0:03:34.09,Default,,0,0,0,,Like how Ryo-san always\Nborrowed from Nakagawa.
+Dialogue: 0,0:03:34.67,0:03:36.05,Default,,0,0,0,,At least I’ve got a reason.
+Dialogue: 0,0:03:36.63,0:03:40.76,Default,,0,0,0,,Toshiro’s a writer who does\Nliterary analysis and fantasy stuff.
+Dialogue: 0,0:03:41.56,0:03:43.85,Default,,0,0,0,,If we invite him,\Nhe’ll probably come.
+Dialogue: 0,0:03:44.39,0:03:45.77,Default,,0,0,0,,We’ll play that angle.
+Dialogue: 0,0:03:45.93,0:03:48.93,Default,,0,0,0,,Feels like we’re the ones\Nbeing played, but okay.
+Dialogue: 0,0:03:49.52,0:03:53.15,Default,,0,0,0,,Wait, where’s your family\Nhome again, Yae-chan?
+Dialogue: 0,0:03:54.48,0:03:55.23,Default,,0,0,0,,An island.
+Dialogue: 0,0:03:57.40,0:03:58.36,Default,,0,0,0,,It is indeed an island.
+Dialogue: 0,0:04:00.45,0:04:01.49,Default,,0,0,0,,Mermaid legends?
+Dialogue: 0,0:04:01.99,0:04:05.54,Default,,0,0,0,,Sounds like a great topic for\Nchildren’s literature, Magi-kun.
+Dialogue: 0,0:04:06.16,0:04:10.08,Default,,0,0,0,,Japan’s first children’s author\Nwrote about Japanese dolls too.
+Dialogue: 0,0:04:10.46,0:04:11.71,Default,,0,0,0,,Ogawa Mimei.
+Dialogue: 0,0:04:12.04,0:04:14.88,Default,,0,0,0,,Love his stuff. Those stories\Nare pretty creepy though.
+Dialogue: 0,0:04:15.17,0:04:16.76,Default,,0,0,0,,I’ve read one too.
+Dialogue: 0,0:04:16.80,0:04:18.47,Default,,0,0,0,,It was in some book I found.
+Dialogue: 0,0:04:18.82,0:04:19.09,Default,,0,0,0,,Books! I’ll take any kind!!
+Dialogue: 0,0:04:19.09,0:04:20.09,Default,,0,0,0,,Books! I’ll take any kind!!\N[Books! I’ll take any kind!!]
+Dialogue: 0,0:04:20.09,0:04:20.97,Default,,0,0,0,,Books! I’ll take any kind!!
+Dialogue: 0,0:04:21.68,0:04:25.27,Default,,0,0,0,,So that’s why your bookshelf’s\Ngot such a weird mix.
+Dialogue: 0,0:04:25.77,0:04:30.11,Default,,0,0,0,,Yeah, I’ve found four copies of\Nthe same self-help book this month.
+Dialogue: 0,0:04:30.69,0:04:33.40,Default,,0,0,0,,So mermaids dragging\Npeople into the sea, huh?
+Dialogue: 0,0:04:33.94,0:04:35.19,Default,,0,0,0,,I’m really curious now.
+Dialogue: 0,0:04:35.44,0:04:39.19,Default,,0,0,0,,Digging into origins and folklore\Nsounds like a fun research angle.
+Dialogue: 0,0:04:40.11,0:04:43.45,Default,,0,0,0,,Professor, if this were a horror movie,\Nyou just flagged yourself for death.
+Dialogue: 0,0:04:46.66,0:04:47.87,Default,,0,0,0,,Honestly, the clarity’s\Non another level.
+Dialogue: 0,0:04:47.91,0:04:50.12,Default,,0,0,0,,-Let’s take a photo.\N-Say cheese!
+Dialogue: 0,0:04:50.75,0:04:52.13,Default,,0,0,0,,What’s with this group, though?
+Dialogue: 0,0:04:52.50,0:04:56.84,Default,,0,0,0,,If I bring only guys, I’ll get\Ngrilled with questions. That’s why.
+Dialogue: 0,0:04:57.17,0:04:59.26,Default,,0,0,0,,We’ll feed you fish. Wanna come?
+Dialogue: 0,0:04:59.59,0:05:00.42,Default,,0,0,0,,I’m in.
+Dialogue: 0,0:05:00.76,0:05:03.14,Default,,0,0,0,,If I go with just girl\Nstudents, people will talk.
+Dialogue: 0,0:05:03.18,0:05:05.22,Default,,0,0,0,,No idea what they might say.
+Dialogue: 0,0:05:05.68,0:05:07.68,Default,,0,0,0,,So I’m counting on\Nyou all as “family trip.”
+Dialogue: 0,0:05:08.10,0:05:09.10,Default,,0,0,0,,Alright!
+Dialogue: 0,0:05:09.69,0:05:12.19,Default,,0,0,0,,Shio-chan, did your\Nparents give you permission?
+Dialogue: 0,0:05:12.44,0:05:13.57,Default,,0,0,0,,Yes, they did.
+Dialogue: 0,0:05:13.56,0:05:16.27,Default,,0,0,0,,Our family motto is:\NTry everything once.
+Dialogue: 0,0:05:16.94,0:05:19.32,Default,,0,0,0,,Even against a great\Nwhite shark, we’ll manage.
+Dialogue: 0,0:05:19.70,0:05:20.53,Default,,0,0,0,,Dang, that’s hardcore.
+Dialogue: 0,0:05:20.57,0:05:23.07,Default,,0,0,0,,Even Jason Statham\Nbarely pulls that off.
+Dialogue: 0,0:05:23.45,0:05:24.03,Default,,0,0,0,,It’s okay.
+Dialogue: 0,0:05:24.37,0:05:24.45,Default,,0,0,0,,[Shio=Mermaid]
+Dialogue: 0,0:05:24.45,0:05:25.41,Default,,0,0,0,,[Shio=Mermaid]\NShio means “mermaid”—
+Dialogue: 0,0:05:25.41,0:05:25.66,Default,,0,0,0,,[Shio=Mermaid]
+Dialogue: 0,0:05:25.66,0:05:28.58,Default,,0,0,0,,[Shio=Mermaid]\NIt’s a name for someone great at swimming.
+Dialogue: 0,0:05:28.58,0:05:28.71,Default,,0,0,0,,[Shio=Mermaid]
+Dialogue: 0,0:05:28.95,0:05:30.54,Default,,0,0,0,,Oh, that kind of mermaid?
+Dialogue: 0,0:05:30.96,0:05:33.25,Default,,0,0,0,,I plan to get certified\Nas a lifeguard too.
+Dialogue: 0,0:05:33.38,0:05:35.92,Default,,0,0,0,,Went to China for\Nmartial arts with my sis,
+Dialogue: 0,0:05:35.96,0:05:39.05,Default,,0,0,0,,and did live ammo training\Nin Guam. I’ve done a lot.
+Dialogue: 0,0:05:39.38,0:05:40.80,Default,,0,0,0,,You’ve got a sister?
+Dialogue: 0,0:05:41.80,0:05:44.68,Default,,0,0,0,,Yep, she bakes baguettes\Nfor me every morning.
+Dialogue: 0,0:05:45.47,0:05:47.76,Default,,0,0,0,,Wow, look at those rocks!
+Dialogue: 0,0:05:47.97,0:05:49.97,Default,,0,0,0,,Careful—don’t lean out too far.
+Dialogue: 0,0:05:50.52,0:05:53.02,Default,,0,0,0,,The tides around\Nhere are kinda tricky.
+Dialogue: 0,0:05:53.44,0:05:57.24,Default,,0,0,0,,Outsiders get too excited,\Nswim around, and get into trouble.
+Dialogue: 0,0:05:57.73,0:05:59.36,Default,,0,0,0,,That’s partly why we\Nworship the mermaid.
+Dialogue: 0,0:05:59.74,0:06:02.03,Default,,0,0,0,,Basically, we’re treating\Nthe sea like a shrine.
+Dialogue: 0,0:06:02.40,0:06:05.24,Default,,0,0,0,,Come to think of it, locals\Ndon’t swim that much, huh?
+Dialogue: 0,0:06:05.87,0:06:07.66,Default,,0,0,0,,Yeah, not very often.
+Dialogue: 0,0:06:08.33,0:06:12.21,Default,,0,0,0,,Some Tokyo folks barely\Neven go to Shibuya, right?
+Dialogue: 0,0:06:12.75,0:06:13.50,Default,,0,0,0,,Seriously?
+Dialogue: 0,0:06:19.05,0:06:21.05,Default,,0,0,0,,Now that I think about it...
+Dialogue: 0,0:06:21.51,0:06:24.26,Default,,0,0,0,,[Mogura bath house]\NIt’s finally time to wear those saved-up shoes.
+Dialogue: 0,0:06:24.26,0:06:24.68,Default,,0,0,0,,[Mogura bath house]
+Dialogue: 0,0:06:24.68,0:06:26.93,Default,,0,0,0,,[Mogura bath house]\NWe’re traveling, after all. Exciting.
+Dialogue: 0,0:06:26.93,0:06:27.39,Default,,0,0,0,,[Mogura bath house]
+Dialogue: 0,0:06:27.43,0:06:27.85,Default,,0,0,0,,[Guillotine store]
+Dialogue: 0,0:06:27.85,0:06:30.48,Default,,0,0,0,,[Guillotine store]\NGoing out, huh? Sounds fun.
+Dialogue: 0,0:06:30.47,0:06:30.55,Default,,0,0,0,,[Guillotine store]
+Dialogue: 0,0:06:30.89,0:06:32.27,Default,,0,0,0,,Take care out there!
+Dialogue: 0,0:06:32.68,0:06:35.73,Default,,0,0,0,,I’ll bring you back a\Nweird shell if I find one.
+Dialogue: 0,0:06:36.48,0:06:37.77,Default,,0,0,0,,That’s your gift for an adult?
+Dialogue: 0,0:06:37.90,0:06:39.07,Default,,0,0,0,,[Drawer's street]
+Dialogue: 0,0:06:39.07,0:06:43.78,Default,,0,0,0,,So Mogura is allowed to travel\Nfar from that place like a prison.
+Dialogue: 0,0:06:44.86,0:06:47.24,Default,,0,0,0,,Not sure who gave\Nhim permission, though.
+Dialogue: 0,0:06:48.78,0:06:52.58,Default,,0,0,0,,Actually, that place might\Nbe a safe zone in a way.
+Dialogue: 0,0:06:53.12,0:06:56.71,Default,,0,0,0,,No cops around, and even if it's\Nrundown, he's got a place to stay.
+Dialogue: 0,0:06:57.13,0:07:00.80,Default,,0,0,0,,He’s got a sister who he seems\Nto get along with, somehow.
+Dialogue: 0,0:07:01.09,0:07:02.22,Default,,0,0,0,,She even gives him snacks.
+Dialogue: 0,0:07:02.76,0:07:05.01,Default,,0,0,0,,If it were me, I’d probably\Nnever wanna leave.
+Dialogue: 0,0:07:05.80,0:07:09.85,Default,,0,0,0,,But isn’t getting into that\Nmindset the real prison?
+Dialogue: 0,0:07:10.93,0:07:12.72,Default,,0,0,0,,I’d definitely lose it in there.
+Dialogue: 0,0:07:13.14,0:07:15.81,Default,,0,0,0,,No, I mean, he’s probably\Nalready gone a little nuts.
+Dialogue: 0,0:07:16.44,0:07:18.36,Default,,0,0,0,,Still, he’s annoyingly helpful.
+Dialogue: 0,0:07:18.73,0:07:21.07,Default,,0,0,0,,People just naturally\Nend up asking him for stuff.
+Dialogue: 0,0:07:21.48,0:07:25.65,Default,,0,0,0,,He’s got this sweet morality, convenient\Nidealism and super human, honesty.
+Dialogue: 0,0:07:25.78,0:07:27.37,Default,,0,0,0,,Even though\Nhe’s in that state...
+Dialogue: 0,0:07:27.53,0:07:30.58,Default,,0,0,0,,He tends to throw himself\Ninto sympathy for others.
+Dialogue: 0,0:07:30.78,0:07:32.95,Default,,0,0,0,,That part almost feels inhuman.
+Dialogue: 0,0:07:33.66,0:07:34.45,Default,,0,0,0,,So I wonder...
+Dialogue: 0,0:07:35.00,0:07:38.09,Default,,0,0,0,,Is all our meddling actually\Nhelping him somehow?
+Dialogue: 0,0:07:38.50,0:07:39.92,Default,,0,0,0,,Magi-kun, we’ve arrived.
+Dialogue: 0,0:07:48.09,0:07:51.93,Default,,0,0,0,,Uh, should we contact your\Nfamily to let them know we made it?
+Dialogue: 0,0:07:53.77,0:07:55.73,Default,,0,0,0,,You really are a\Ncity boy, Magi-kun.
+Dialogue: 0,0:07:56.73,0:08:01.53,Default,,0,0,0,,The second we stepped off the boat, the\Nwhole island knew Kirihara brought guests.
+Dialogue: 0,0:08:01.90,0:08:05.15,Default,,0,0,0,,One guy of same age, two\Nteens, probably high schoolers.
+Dialogue: 0,0:08:05.36,0:08:08.49,Default,,0,0,0,,Three adults in their 30s.\NNone with criminal records.
+Dialogue: 0,0:08:08.91,0:08:09.62,Default,,0,0,0,,Yeah, that info’s already\Nspread all over the island.
+Dialogue: 0,0:08:09.62,0:08:12.00,Default,,0,0,0,,[Sweep]
+Dialogue: 0,0:08:12.58,0:08:13.33,Default,,0,0,0,,Are they CIA?
+Dialogue: 0,0:08:14.87,0:08:18.04,Default,,0,0,0,,If you need to buy anything, there’s a\Nstore called Nakama besides the co-op.
+Dialogue: 0,0:08:18.17,0:08:21.72,Default,,0,0,0,,Even if no one's there, just\Nleave money. I’ll let them know.
+Dialogue: 0,0:08:21.75,0:08:22.71,Default,,0,0,0,,What’s “Nakama”?
+Dialogue: 0,0:08:23.30,0:08:25.01,Default,,0,0,0,,It’s... Nakama is, uh...
+Dialogue: 0,0:08:25.63,0:08:27.34,Default,,0,0,0,,Something Mr. Nakama runs.
+Dialogue: 0,0:08:28.01,0:08:28.72,Default,,0,0,0,,A “something” store.
+Dialogue: 0,0:08:29.18,0:08:32.23,Default,,0,0,0,,Locals just treat it like\Nyour everyday go-to shop.
+Dialogue: 0,0:08:32.60,0:08:34.89,Default,,0,0,0,,No need to be so surprised.
+Dialogue: 0,0:08:35.14,0:08:36.77,Default,,0,0,0,,Most islanders are pretty nice.
+Dialogue: 0,0:08:36.81,0:08:41.23,Default,,0,0,0,,Before I moved to Tokyo, everyone helped\Ntrain me for things like locking doors.
+Dialogue: 0,0:08:41.56,0:08:43.23,Default,,0,0,0,,-Aww, that’s a sweet story.\N-Aww, that's a sweet story.
+Dialogue: 0,0:08:43.69,0:08:45.44,Default,,0,0,0,,Oh, and really important—um...
+Dialogue: 0,0:08:46.24,0:08:49.08,Default,,0,0,0,,In front of grand lady of big\Nlandlord’s house—never eat beans.
+Dialogue: 0,0:08:49.07,0:08:50.82,Default,,0,0,0,,[If done otherwise....\Nat that moment...]
+Dialogue: 0,0:08:50.82,0:08:51.45,Default,,0,0,0,,Why not?
+Dialogue: 0,0:08:51.91,0:08:53.75,Default,,0,0,0,,Even talking about\Nbeans is kinda taboo.
+Dialogue: 0,0:08:54.08,0:08:55.29,Default,,0,0,0,,What’s the reason?
+Dialogue: 0,0:08:56.66,0:08:58.54,Default,,0,0,0,,Why won’t you\Ntell me the reason?
+Dialogue: 0,0:08:59.21,0:09:00.34,Default,,0,0,0,,About that...
+Dialogue: 0,0:09:00.79,0:09:03.96,Default,,0,0,0,,Well, if you ever become\Na resident here, Magi-kun.
+Dialogue: 0,0:09:04.42,0:09:07.59,Default,,0,0,0,,You’ll hear the story on the third\Nday of your third New Year’s here.
+Dialogue: 0,0:09:07.76,0:09:11.26,Default,,0,0,0,,Yae-chan, are you just\Nmessing with a city boy for fun?
+Dialogue: 0,0:09:11.72,0:09:12.51,Default,,0,0,0,,Anyway...
+Dialogue: 0,0:09:13.10,0:09:13.43,Default,,0,0,0,,[Staring]
+Dialogue: 0,0:09:13.43,0:09:17.31,Default,,0,0,0,,[Staring]\NSome spirits are totally staring. Are these folks ex-islanders?
+Dialogue: 0,0:09:17.31,0:09:17.35,Default,,0,0,0,,Some spirits are totally staring. Are these folks ex-islanders?
+Dialogue: 0,0:09:17.35,0:09:18.35,Default,,0,0,0,,[Who he is?]
+Dialogue: 0,0:09:18.39,0:09:18.64,Default,,0,0,0,,[I wonder where he came from]
+Dialogue: 0,0:09:18.68,0:09:19.06,Default,,0,0,0,,Yeah, mostly.
+Dialogue: 0,0:09:19.06,0:09:19.60,Default,,0,0,0,,Yeah, mostly.\N[What he wants to do here?]
+Dialogue: 0,0:09:19.60,0:09:20.14,Default,,0,0,0,,[What he wants to do here?]
+Dialogue: 0,0:09:20.14,0:09:23.02,Default,,0,0,0,,They’re just naturally\Ncurious about outsiders.
+Dialogue: 0,0:09:23.81,0:09:25.73,Default,,0,0,0,,Ah, Yaeko-chan!
+Dialogue: 0,0:09:25.98,0:09:27.82,Default,,0,0,0,,Oh hey, Grandma Hanada!
+Dialogue: 0,0:09:28.03,0:09:30.37,Default,,0,0,0,,Wow, look at you!\NAll city-fied now, huh!
+Dialogue: 0,0:09:31.36,0:09:33.53,Default,,0,0,0,,Maybe I’ve turned\Ninto a fine lady?
+Dialogue: 0,0:09:33.95,0:09:38.25,Default,,0,0,0,,And look at you—showin’ up with\Na whole gang of good-lookin’ guys.
+Dialogue: 0,0:09:38.37,0:09:40.41,Default,,0,0,0,,Now Granny wants\Nto look younger!
+Dialogue: 0,0:09:41.75,0:09:44.25,Default,,0,0,0,,Being from Tokyo\Nsuddenly feels awkward here.
+Dialogue: 0,0:09:45.09,0:09:45.38,Default,,0,0,0,,[Hanada Rental bicyles and mopeds]
+Dialogue: 0,0:09:45.38,0:09:47.88,Default,,0,0,0,,[Hanada Rental bicyles and mopeds]\NYou’re heading to the Kirihara place?
+Dialogue: 0,0:09:47.88,0:09:48.30,Default,,0,0,0,,[Hanada Rental bicyles and mopeds]
+Dialogue: 0,0:09:48.30,0:09:51.30,Default,,0,0,0,,[Hanada Rental bicyles and mopeds]\NThen feel free to use these mopeds.
+Dialogue: 0,0:09:51.30,0:09:51.47,Default,,0,0,0,,[Hanada Rental bicyles and mopeds]
+Dialogue: 0,0:09:51.47,0:09:54.18,Default,,0,0,0,,[Hanada Rental bicyles and mopeds]\NJust return them when you’re done, no problem.
+Dialogue: 0,0:09:54.18,0:09:54.31,Default,,0,0,0,,[Hanada Rental bicyles and mopeds]
+Dialogue: 0,0:09:54.30,0:09:55.80,Default,,0,0,0,,[Hanada Rental bicyles and mopeds]\NThank you so much.
+Dialogue: 0,0:09:55.80,0:09:55.84,Default,,0,0,0,,[Hanada Rental bicyles and mopeds]
+Dialogue: 0,0:09:55.97,0:09:58.64,Default,,0,0,0,,This island really has its\Nown way of doing things.
+Dialogue: 0,0:09:59.39,0:10:02.06,Default,,0,0,0,,Walking there takes two\Nhours, so yeah, let’s use them.
+Dialogue: 0,0:10:02.60,0:10:05.52,Default,,0,0,0,,Alright, who’s got a license\Nand can take a passenger?
+Dialogue: 0,0:10:25.88,0:10:29.47,Default,,0,0,0,,If you'd waited at the port,\NI could’ve done a few trips.
+Dialogue: 0,0:10:30.13,0:10:32.47,Default,,0,0,0,,Waiting alone kinda sucks.
+Dialogue: 0,0:10:33.51,0:10:37.60,Default,,0,0,0,,Well, he did say he could\Nhit 70 km/h on a bicycle.
+Dialogue: 0,0:10:40.02,0:10:41.44,Default,,0,0,0,,Is that the festival site?
+Dialogue: 0,0:10:42.10,0:10:43.52,Default,,0,0,0,,Looks like the\Nsea’s full of people.
+Dialogue: 0,0:10:43.94,0:10:46.44,Default,,0,0,0,,Yae-chan’s house must\Nbe near the island center.
+Dialogue: 0,0:10:49.07,0:10:49.90,Default,,0,0,0,,[-Hello -Yaeko -Welcome]
+Dialogue: 0,0:10:49.90,0:10:51.53,Default,,0,0,0,,Dad, Mom—
+Dialogue: 0,0:10:51.57,0:10:53.36,Default,,0,0,0,,Grandpa, Grandma—
+Dialogue: 0,0:10:53.40,0:10:56.86,Default,,0,0,0,,All my siblings— Great-Grandpa!
+Dialogue: 0,0:10:59.99,0:11:01.20,Default,,0,0,0,,Welcome home, Yaeko.
+Dialogue: 0,0:11:01.41,0:11:02.95,Default,,0,0,0,,Welcome, dear guests.
+Dialogue: 0,0:11:07.67,0:11:08.75,Default,,0,0,0,,You are...?
+Dialogue: 0,0:11:09.21,0:11:12.34,Default,,0,0,0,,Oh, the Sato guy who came\Nto the town office recently?
+Dialogue: 0,0:11:12.38,0:11:13.09,Default,,0,0,0,,Who’s that?
+Dialogue: 0,0:11:14.38,0:11:18.05,Default,,0,0,0,,Guess he didn’t expect\NMogura to actually show up.
+Dialogue: 0,0:11:18.55,0:11:19.01,Default,,0,0,0,,Maybe it’s the hairstyle.
+Dialogue: 0,0:11:19.01,0:11:20.22,Default,,0,0,0,,Maybe it’s the hairstyle.\N[Scratching]
+Dialogue: 0,0:11:20.22,0:11:20.93,Default,,0,0,0,,[Scratching]
+Dialogue: 0,0:11:20.93,0:11:23.06,Default,,0,0,0,,Hairstyle really does\Nshape how people see you.
+Dialogue: 0,0:11:23.85,0:11:26.39,Default,,0,0,0,,Sorry for the trouble\Nof coming all this way.
+Dialogue: 0,0:11:27.35,0:11:28.18,Default,,0,0,0,,No, I’m glad.
+Dialogue: 0,0:11:28.69,0:11:31.32,Default,,0,0,0,,It’s rare to meet someone\Nfrom the past like this.
+Dialogue: 0,0:11:31.94,0:11:32.94,Default,,0,0,0,,Thanks, Yae-chan.
+Dialogue: 0,0:11:35.53,0:11:38.16,Default,,0,0,0,,But Great-Grandpa’s\Nreally lively today.
+Dialogue: 0,0:11:38.20,0:11:40.79,Default,,0,0,0,,Probably because we\Nbrought a bunch of guests.
+Dialogue: 0,0:11:40.83,0:11:43.21,Default,,0,0,0,,Right? Let’s go enjoy\Nthe festival together.
+Dialogue: 0,0:11:45.87,0:11:46.75,Default,,0,0,0,,This place is huge...
+Dialogue: 0,0:11:46.87,0:11:49.12,Default,,0,0,0,,All of this is Kirihara land?
+Dialogue: 0,0:11:50.29,0:11:51.46,Default,,0,0,0,,It’s just big, that’s all.
+Dialogue: 0,0:11:51.46,0:11:53.13,Default,,0,0,0,,Worth next to nothing.
+Dialogue: 0,0:11:56.51,0:11:56.68,Default,,0,0,0,,Thanks for always looking out for Yaeko.
+Dialogue: 0,0:11:56.68,0:11:58.14,Default,,0,0,0,,Thanks for always looking out for Yaeko.\N[Father, mother, younger sister,
+Dialogue: 0,0:11:58.14,0:11:58.27,Default,,0,0,0,,Thanks for always looking out for Yaeko.
+Dialogue: 0,0:11:58.26,0:11:59.01,Default,,0,0,0,,Thanks for always looking out for Yaeko.\Ngrandfather, grandmother, great-grandfather]
+Dialogue: 0,0:11:59.01,0:12:01.35,Default,,0,0,0,,grandfather, grandmother, great-grandfather]
+Dialogue: 0,0:12:01.64,0:12:02.68,Default,,0,0,0,,They’re all so little.
+Dialogue: 0,0:12:03.10,0:12:04.14,Default,,0,0,0,,That one’s my sister.
+Dialogue: 0,0:12:04.31,0:12:05.56,Default,,0,0,0,,Still in elementary school.
+Dialogue: 0,0:12:06.35,0:12:07.60,Default,,0,0,0,,Go on, say hi.
+Dialogue: 0,0:12:09.69,0:12:11.48,Default,,0,0,0,,Hello, I’m Yoshino.
+Dialogue: 0,0:12:11.86,0:12:13.61,Default,,0,0,0,,And there is my little brother—
+Dialogue: 0,0:12:13.82,0:12:15.57,Default,,0,0,0,,Hello, I’m Miyama.\NI’m in middle school.
+Dialogue: 0,0:12:15.86,0:12:17.95,Default,,0,0,0,,What innocent siblings they are.
+Dialogue: 0,0:12:18.66,0:12:19.91,Default,,0,0,0,,[Little brother Magi]
+Dialogue: 0,0:12:19.91,0:12:23.87,Default,,0,0,0,,There's not much here,\Nbut please enjoy the fish.
+Dialogue: 0,0:12:24.08,0:12:25.33,Default,,0,0,0,,Sis, where’s our souvenir?
+Dialogue: 0,0:12:25.66,0:12:27.66,Default,,0,0,0,,Don’t be so greedy, that’s rude.
+Dialogue: 0,0:12:28.04,0:12:29.25,Default,,0,0,0,,I brought some. Look.
+Dialogue: 0,0:12:30.13,0:12:32.42,Default,,0,0,0,,Ah, that’s\NTokyo-exclusive stuff!
+Dialogue: 0,0:12:32.50,0:12:34.34,Default,,0,0,0,,Yay! Thanks, sis!
+Dialogue: 0,0:12:34.76,0:12:35.93,Default,,0,0,0,,You’re so shameless.
+Dialogue: 0,0:12:36.55,0:12:37.68,Default,,0,0,0,,My brother is good I guess.
+Dialogue: 0,0:12:37.67,0:12:39.13,Default,,0,0,0,,[True brother]
+Dialogue: 0,0:12:39.51,0:12:41.14,Default,,0,0,0,,Sorry to spring this on you, but
+Dialogue: 0,0:12:41.18,0:12:45.27,Default,,0,0,0,,we have prep work, so\Nfeel free to look around.
+Dialogue: 0,0:12:45.93,0:12:48.39,Default,,0,0,0,,Yaeko, take\Ngreat-grandpa too, okay?
+Dialogue: 0,0:12:48.73,0:12:49.56,Default,,0,0,0,,Sure!
+Dialogue: 0,0:12:51.61,0:12:53.32,Default,,0,0,0,,[Ward of evil spirits]
+Dialogue: 0,0:12:53.36,0:12:53.94,Default,,0,0,0,,[Shooting game]
+Dialogue: 0,0:12:53.94,0:12:55.44,Default,,0,0,0,,[Shooting game]\NThis is quite a large-scale setup.
+Dialogue: 0,0:12:55.44,0:12:55.77,Default,,0,0,0,,[Shooting game]
+Dialogue: 0,0:12:55.78,0:12:56.03,Default,,0,0,0,,[Takoyaki]
+Dialogue: 0,0:12:56.03,0:12:59.16,Default,,0,0,0,,[Takoyaki]\NIt’s an all-island event, and tomorrow’s the main day.
+Dialogue: 0,0:12:59.15,0:12:59.19,Default,,0,0,0,,It’s an all-island event, and tomorrow’s the main day.
+Dialogue: 0,0:12:59.74,0:13:02.70,Default,,0,0,0,,That statue is the\Nfestival's main Mermaid.
+Dialogue: 0,0:13:03.24,0:13:05.91,Default,,0,0,0,,Oh, so it’s this kind\Nof mermaid, huh?
+Dialogue: 0,0:13:06.45,0:13:07.87,Default,,0,0,0,,Photos are allowed.
+Dialogue: 0,0:13:08.25,0:13:11.17,Default,,0,0,0,,Photos help make\Nthe report look nicer.
+Dialogue: 0,0:13:12.25,0:13:13.13,Default,,0,0,0,,Totally, right?
+Dialogue: 0,0:13:13.21,0:13:16.38,Default,,0,0,0,,Let’s be real, photos\Nfluff up reports.
+Dialogue: 0,0:13:16.71,0:13:19.59,Default,,0,0,0,,Shooting arrows at that\Nstatue is the highlight.
+Dialogue: 0,0:13:19.88,0:13:21.59,Default,,0,0,0,,After that, it gets burned.
+Dialogue: 0,0:13:21.89,0:13:24.10,Default,,0,0,0,,So basically, it's\Nfor warding off evil?
+Dialogue: 0,0:13:24.39,0:13:27.31,Default,,0,0,0,,Yeah, kinda like\NSetsubun rituals.
+Dialogue: 0,0:13:27.31,0:13:28.06,Default,,0,0,0,,[Up-down]
+Dialogue: 0,0:13:28.06,0:13:29.23,Default,,0,0,0,,There’ll be various actions mid-ceremony,
+Dialogue: 0,0:13:29.23,0:13:31.53,Default,,0,0,0,,There’ll be various actions mid-ceremony,\N[Up-down]
+Dialogue: 0,0:13:31.53,0:13:31.57,Default,,0,0,0,,[Up-down]
+Dialogue: 0,0:13:31.56,0:13:34.23,Default,,0,0,0,,just try and go with the flow.
+Dialogue: 0,0:13:34.31,0:13:34.94,Default,,0,0,0,,What’s that?
+Dialogue: 0,0:13:34.98,0:13:36.82,Default,,0,0,0,,That part sounds more\Ninteresting than the main.
+Dialogue: 0,0:13:37.44,0:13:40.69,Default,,0,0,0,,They say it's better\Nwith lots of people,
+Dialogue: 0,0:13:40.90,0:13:43.11,Default,,0,0,0,,so guests are totally welcome.
+Dialogue: 0,0:13:43.24,0:13:46.29,Default,,0,0,0,,Why do you always\Ndodge explaining the rules?
+Dialogue: 0,0:13:46.83,0:13:48.33,Default,,0,0,0,,Can't I put that in the report?
+Dialogue: 0,0:13:48.54,0:13:48.92,Default,,0,0,0,,[Shooting game]
+Dialogue: 0,0:13:48.91,0:13:50.50,Default,,0,0,0,,[Shooting game]\NOoh, target shooting!
+Dialogue: 0,0:13:50.50,0:13:51.21,Default,,0,0,0,,[Shooting game]
+Dialogue: 0,0:13:51.21,0:13:52.09,Default,,0,0,0,,[Shooting game]\NWanna try, Grandpa?
+Dialogue: 0,0:13:52.08,0:13:52.12,Default,,0,0,0,,[Shooting game]
+Dialogue: 0,0:13:52.88,0:13:54.38,Default,,0,0,0,,Hey, let’s all give it a shot.
+Dialogue: 0,0:13:54.79,0:13:56.42,Default,,0,0,0,,Magi, you play FPS, right?
+Dialogue: 0,0:13:56.63,0:13:57.92,Default,,0,0,0,,Show us your skills.
+Dialogue: 0,0:13:59.59,0:14:00.13,Default,,0,0,0,,Professor.
+Dialogue: 0,0:14:00.22,0:14:01.93,Default,,0,0,0,,You want to try too?
+Dialogue: 0,0:14:02.30,0:14:03.43,Default,,0,0,0,,Something wrong?
+Dialogue: 0,0:14:05.97,0:14:08.06,Default,,0,0,0,,Ikebukuro’s taken a liking to that thing and won’t move.
+Dialogue: 0,0:14:08.06,0:14:09.76,Default,,0,0,0,,Ikebukuro’s taken a liking to that thing and won’t move.\N[Ikayaki]
+Dialogue: 0,0:14:09.76,0:14:09.90,Default,,0,0,0,,[Ikayaki]
+Dialogue: 0,0:14:09.89,0:14:11.47,Default,,0,0,0,,Ah, the fish drying rack?
+Dialogue: 0,0:14:11.89,0:14:13.27,Default,,0,0,0,,He’s nagging me to eat fish.
+Dialogue: 0,0:14:13.73,0:14:16.40,Default,,0,0,0,,Whatever I eat,\NIkebukuro tastes it too.
+Dialogue: 0,0:14:17.23,0:14:18.73,Default,,0,0,0,,That’s how your\Nsystem works, huh?
+Dialogue: 0,0:14:19.40,0:14:21.44,Default,,0,0,0,,Now he wants this installed at home too.
+Dialogue: 0,0:14:21.45,0:14:22.25,Default,,0,0,0,,Now he wants this installed at home too.\N[Waving]
+Dialogue: 0,0:14:22.25,0:14:22.28,Default,,0,0,0,,[Waving]
+Dialogue: 0,0:14:25.41,0:14:26.75,Default,,0,0,0,,Wow, Grandpa’s amazing.
+Dialogue: 0,0:14:27.08,0:14:27.66,Default,,0,0,0,,So cool!
+Dialogue: 0,0:14:28.79,0:14:30.42,Default,,0,0,0,,You're pretty good yourself.
+Dialogue: 0,0:14:30.79,0:14:32.96,Default,,0,0,0,,Nah, you were way better.
+Dialogue: 0,0:14:33.42,0:14:36.34,Default,,0,0,0,,Yeah, he used to be\Ngreat with guns too.
+Dialogue: 0,0:14:36.67,0:14:39.92,Default,,0,0,0,,He even had a hunting\Nlicense back in the day.
+Dialogue: 0,0:14:41.59,0:14:43.43,Default,,0,0,0,,Hey, how about you, Sato-san?
+Dialogue: 0,0:14:44.13,0:14:45.38,Default,,0,0,0,,Stop calling me that!
+Dialogue: 0,0:14:47.14,0:14:47.97,Default,,0,0,0,,Nah, I’m hopeless.
+Dialogue: 0,0:14:48.26,0:14:49.85,Default,,0,0,0,,I’ve always been bad with guns.
+Dialogue: 0,0:14:50.22,0:14:52.60,Default,,0,0,0,,Sato-san can't hit a thing.
+Dialogue: 0,0:14:53.10,0:14:54.89,Default,,0,0,0,,Stop calling me that already!
+Dialogue: 0,0:14:55.27,0:14:56.77,Default,,0,0,0,,Man, you suck.
+Dialogue: 0,0:14:56.81,0:14:58.73,Default,,0,0,0,,So lame for someone your age.
+Dialogue: 0,0:15:05.32,0:15:07.53,Default,,0,0,0,,Mogura-san, that was awesome!
+Dialogue: 0,0:15:08.24,0:15:11.03,Default,,0,0,0,,Ladies, please pick\Nwhatever prize you like.
+Dialogue: 0,0:15:13.16,0:15:14.12,Default,,0,0,0,,Sato-san...
+Dialogue: 0,0:15:15.25,0:15:18.46,Default,,0,0,0,,You don’t feel bad\Nbeating up on an old man?
+Dialogue: 0,0:15:18.54,0:15:19.12,Default,,0,0,0,,Geezer!
+Dialogue: 0,0:15:20.21,0:15:22.59,Default,,0,0,0,,Great-grandpa\Nlooks so happy today.
+Dialogue: 0,0:15:23.34,0:15:26.09,Default,,0,0,0,,He’s always been\Ncompetitive and proud.
+Dialogue: 0,0:15:26.43,0:15:28.06,Default,,0,0,0,,What a cute old man.
+Dialogue: 0,0:15:28.72,0:15:32.81,Default,,0,0,0,,Weird how guns and\Nbows both aim at targets,
+Dialogue: 0,0:15:32.98,0:15:35.27,Default,,0,0,0,,but people aren’t\Nalways good at both.
+Dialogue: 0,0:15:36.02,0:15:37.73,Default,,0,0,0,,Well, it depends on the person.
+Dialogue: 0,0:15:38.31,0:15:42.44,Default,,0,0,0,,They're totally different—logic,\Naiming style, everything.
+Dialogue: 0,0:15:42.86,0:15:45.57,Default,,0,0,0,,I wonder if anyone’s\Nmastered both?
+Dialogue: 0,0:15:45.86,0:15:47.03,Default,,0,0,0,,If so, they’d be amazing.
+Dialogue: 0,0:15:47.28,0:15:48.87,Default,,0,0,0,,Wow, didn’t know that.
+Dialogue: 0,0:15:49.16,0:15:49.83,Default,,0,0,0,,Depends on the person.
+Dialogue: 0,0:15:50.16,0:15:51.50,Default,,0,0,0,,Yeah, it really varies.
+Dialogue: 0,0:15:52.29,0:15:56.79,Default,,0,0,0,,He probably used bows\Nfor way longer than guns.
+Dialogue: 0,0:15:57.50,0:16:00.84,Default,,0,0,0,,Yaeko, the sea looks\Nbeautiful from here.
+Dialogue: 0,0:16:01.67,0:16:04.01,Default,,0,0,0,,That's the rock we saw\Nwhen we came by boat.
+Dialogue: 0,0:16:04.63,0:16:06.59,Default,,0,0,0,,It's called Mermaid Rock.
+Dialogue: 0,0:16:08.84,0:16:10.97,Default,,0,0,0,,It really does look like\Nsomething’s emerging.
+Dialogue: 0,0:16:21.40,0:16:22.32,Default,,0,0,0,,I see.
+Dialogue: 0,0:16:22.36,0:16:24.15,Default,,0,0,0,,So that’s the Mermaid?
+Dialogue: 0,0:16:24.86,0:16:28.36,Default,,0,0,0,,Drowning, capsized ships,\Nsuicides—typical sea tragedies.
+Dialogue: 0,0:16:28.61,0:16:30.24,Default,,0,0,0,,Yeah, happens a lot at sea.
+Dialogue: 0,0:16:30.57,0:16:32.78,Default,,0,0,0,,Maybe they’re souls\Nthat died in the sea.
+Dialogue: 0,0:16:33.29,0:16:35.67,Default,,0,0,0,,It’s a common tale,\Nbut this one's intense.
+Dialogue: 0,0:16:38.04,0:16:39.92,Default,,0,0,0,,They showed up\Njust for the festival.
+Dialogue: 0,0:16:40.42,0:16:44.22,Default,,0,0,0,,Just like the stalker\Nghost—spirits want to be noticed.
+Dialogue: 0,0:16:45.09,0:16:49.05,Default,,0,0,0,,[Screaming]
+Dialogue: 0,0:16:50.64,0:16:52.81,Default,,0,0,0,,Mermaid-sama! Mermaid-sama!
+Dialogue: 0,0:16:53.14,0:16:55.89,Default,,0,0,0,,So it is a ritual\Nto appease her!
+Dialogue: 0,0:16:56.48,0:17:00.15,Default,,0,0,0,,On the boat earlier, I\Nmentioned the current being odd—
+Dialogue: 0,0:17:00.40,0:17:04.36,Default,,0,0,0,,That rock’s called “Mermaid\NRock,” aka “Where They End Up.”
+Dialogue: 0,0:17:04.61,0:17:08.95,Default,,0,0,0,,In other words, drowning\Nvictims often wash up there.
+Dialogue: 0,0:17:09.49,0:17:12.16,Default,,0,0,0,,No wonder it’s\Nbrimming with spirits.
+Dialogue: 0,0:17:12.74,0:17:14.49,Default,,0,0,0,,Not much will of\Ntheir own, though.
+Dialogue: 0,0:17:15.04,0:17:18.46,Default,,0,0,0,,Come to think of it, Magi\Nkept trying to hide that earlier...
+Dialogue: 0,0:17:19.00,0:17:21.84,Default,,0,0,0,,Most people can’t\Neven see that thing.
+Dialogue: 0,0:17:22.25,0:17:24.38,Default,,0,0,0,,Writing about it might\Njust confuse folks.
+Dialogue: 0,0:17:25.30,0:17:29.76,Default,,0,0,0,,You’ll feel how hard it is to\Ndescribe the unseen in writing.
+Dialogue: 0,0:17:30.34,0:17:31.34,Default,,0,0,0,,Happens to me often too.
+Dialogue: 0,0:17:31.84,0:17:35.34,Default,,0,0,0,,Still, it's rare to see something\Nshaped like a mermaid.
+Dialogue: 0,0:17:35.89,0:17:39.23,Default,,0,0,0,,Could be the same type\Nas Ikebukuro or Nabeshima?
+Dialogue: 0,0:17:39.69,0:17:41.69,Default,,0,0,0,,So Mermaid-sama\Nreally exists, huh?
+Dialogue: 0,0:17:42.31,0:17:44.15,Default,,0,0,0,,I wonder if she’s harmless.
+Dialogue: 0,0:17:44.48,0:17:45.65,Default,,0,0,0,,Hard to say.
+Dialogue: 0,0:17:45.69,0:17:47.73,Default,,0,0,0,,She’s just... sad.
+Dialogue: 0,0:17:48.44,0:17:52.95,Default,,0,0,0,,We have to keep the living and\Nthe dead at a distance through rituals.
+Dialogue: 0,0:17:53.12,0:17:57.92,Default,,0,0,0,,We can't fix her\Nsadness, no matter what.
+Dialogue: 0,0:17:58.37,0:18:02.12,Default,,0,0,0,,All we can do is make\Nsure we don't get pulled in.
+Dialogue: 0,0:18:02.50,0:18:03.92,Default,,0,0,0,,Drawing the line is key.
+Dialogue: 0,0:18:05.13,0:18:06.51,Default,,0,0,0,,I always say that.
+Dialogue: 0,0:18:06.88,0:18:08.34,Default,,0,0,0,,You really can see it too?
+Dialogue: 0,0:18:11.22,0:18:14.97,Default,,0,0,0,,Still, Kirihara’s\Nrecovered really well.
+Dialogue: 0,0:18:15.26,0:18:17.18,Default,,0,0,0,,Youth sure is amazing.
+Dialogue: 0,0:18:17.18,0:18:18.81,Default,,0,0,0,,Yeah, I was shocked too.
+Dialogue: 0,0:18:24.77,0:18:25.81,Default,,0,0,0,,You can see it too?
+Dialogue: 0,0:18:26.98,0:18:29.90,Default,,0,0,0,,We’re both more messed\Nup than we thought.
+Dialogue: 0,0:18:30.44,0:18:31.32,Default,,0,0,0,,Stay strong, man.
+Dialogue: 0,0:18:31.99,0:18:36.95,Default,,0,0,0,,Even if that thing’s real, we\Njust gotta not get dragged in.
+Dialogue: 0,0:18:37.41,0:18:41.00,Default,,0,0,0,,You’re the kind of guy who\Nfeeds spirits on their deathbed.
+Dialogue: 0,0:18:41.46,0:18:41.96,Default,,0,0,0,,That's kind.
+Dialogue: 0,0:18:43.50,0:18:45.67,Default,,0,0,0,,But I think it’s time\Nyou drew a line too.
+Dialogue: 0,0:18:48.46,0:18:49.04,Default,,0,0,0,,Huh?
+Dialogue: 0,0:18:51.84,0:18:53.05,Default,,0,0,0,,What is it, Yae-chan?
+Dialogue: 0,0:18:56.09,0:18:57.38,Default,,0,0,0,,Um, Mori-kun?
+Dialogue: 0,0:19:00.93,0:19:02.01,Default,,0,0,0,,That’s Mori-kun, right?
+Dialogue: 0,0:19:02.81,0:19:03.31,Default,,0,0,0,,No?
+Dialogue: 0,0:19:03.52,0:19:03.98,Default,,0,0,0,,Um...
+Dialogue: 0,0:19:04.14,0:19:04.64,Default,,0,0,0,,That thing.
+Dialogue: 0,0:19:06.77,0:19:07.90,Default,,0,0,0,,I'm Kirihara Yaeko.
+Dialogue: 0,0:19:08.19,0:19:09.65,Default,,0,0,0,,Long time no see. Uh...
+Dialogue: 0,0:19:15.03,0:19:16.45,Default,,0,0,0,,Huh? Friend of yours?
+Dialogue: 0,0:19:17.20,0:19:18.95,Default,,0,0,0,,Yeah... something like that.
+Dialogue: 0,0:19:23.66,0:19:25.33,Default,,0,0,0,,The eve festival has begun!
+Dialogue: 0,0:19:26.29,0:19:27.08,Default,,0,0,0,,Let’s check it out!
+Dialogue: 0,0:19:29.50,0:19:30.04,Default,,0,0,0,,Hey, Magi.
+Dialogue: 0,0:19:30.63,0:19:31.80,Default,,0,0,0,,Don’t stare too long.
+Dialogue: 0,0:19:32.21,0:19:35.34,Default,,0,0,0,,Like I said before, spirits\Nwho want attention—
+Dialogue: 0,0:19:35.72,0:19:37.35,Default,,0,0,0,,they'll cling and mess you up.
+Dialogue: 0,0:19:38.01,0:19:38.55,Default,,0,0,0,,Right.
+Dialogue: 0,0:19:38.97,0:19:43.02,Default,,0,0,0,,That whole “dragged\Ninto the sea” thing—it’s that.
+Dialogue: 0,0:19:43.56,0:19:44.60,Default,,0,0,0,,Just don’t dwell on it.
+Dialogue: 0,0:19:45.39,0:19:47.18,Default,,0,0,0,,To all our island guests,
+Dialogue: 0,0:19:47.31,0:19:50.02,Default,,0,0,0,,thank you very much\Nfor coming today.
+Dialogue: 0,0:19:50.36,0:19:54.61,Default,,0,0,0,,On behalf of the entire island, we\Nof the Samejima family thank you.
+Dialogue: 0,0:19:54.82,0:19:55.82,Default,,0,0,0,,That’s her.
+Dialogue: 0,0:19:56.07,0:19:58.20,Default,,0,0,0,,The great matriarch\Nof the big landowners.
+Dialogue: 0,0:19:58.74,0:20:00.53,Default,,0,0,0,,No one’s touching those beans...
+Dialogue: 0,0:20:00.78,0:20:03.32,Default,,0,0,0,,What’s with that\Nspooky little rule?
+Dialogue: 0,0:20:04.45,0:20:06.83,Default,,0,0,0,,So she’s like the\Nqueen of this island?
+Dialogue: 0,0:20:07.29,0:20:08.12,Default,,0,0,0,,Basically, yeah.
+Dialogue: 0,0:20:08.54,0:20:10.79,Default,,0,0,0,,Technically, she’s\Nthe king’s mother.
+Dialogue: 0,0:20:10.92,0:20:11.21,Default,,0,0,0,,[Plant 1- Yaeko Mom and Dad works in seafood processing plant]
+Dialogue: 0,0:20:11.21,0:20:12.63,Default,,0,0,0,,[Plant 1- Yaeko Mom and Dad works in seafood processing plant]\NMy parents too, actually—
+Dialogue: 0,0:20:12.63,0:20:16.68,Default,,0,0,0,,[Plant 1- Yaeko Mom and Dad works in seafood processing plant]\Na lot of islanders work at the seafood processing company.
+Dialogue: 0,0:20:16.68,0:20:16.81,Default,,0,0,0,,[Plant 1- Yaeko Mom and Dad works in seafood processing plant]
+Dialogue: 0,0:20:16.80,0:20:20.10,Default,,0,0,0,,[Plant 1- Yaeko Mom and Dad works in seafood processing plant]\NThe president of that company is her son.
+Dialogue: 0,0:20:20.10,0:20:20.48,Default,,0,0,0,,[Plant 1- Yaeko Mom and Dad works in seafood processing plant]
+Dialogue: 0,0:20:20.47,0:20:23.72,Default,,0,0,0,,[Plant 1- Yaeko Mom and Dad works in seafood processing plant]\NHer family used to be the village heads of this island.
+Dialogue: 0,0:20:23.72,0:20:24.01,Default,,0,0,0,,Her family used to be the village heads of this island.
+Dialogue: 0,0:20:24.22,0:20:26.64,Default,,0,0,0,,That’s the president—her son.
+Dialogue: 0,0:20:26.94,0:20:29.99,Default,,0,0,0,,Basically, no one\Ndares defy that family.
+Dialogue: 0,0:20:30.19,0:20:31.44,Default,,0,0,0,,She’s that important, huh?
+Dialogue: 0,0:20:32.02,0:20:34.31,Default,,0,0,0,,Totally different from Tokyo.
+Dialogue: 0,0:20:34.36,0:20:36.32,Default,,0,0,0,,Watch what you say around here.
+Dialogue: 0,0:20:36.32,0:20:37.03,Default,,0,0,0,,Otherwise, It’ll come.
+Dialogue: 0,0:20:37.20,0:20:37.83,Default,,0,0,0,,What?
+Dialogue: 0,0:20:37.82,0:20:38.70,Default,,0,0,0,,The authorities.
+Dialogue: 0,0:20:38.70,0:20:39.53,Default,,0,0,0,,Authorities!?
+Dialogue: 0,0:20:40.07,0:20:42.16,Default,,0,0,0,,Now then, everyone,\Ntogether now—
+Dialogue: 0,0:20:42.58,0:20:43.92,Default,,0,0,0,,That family keeps the\Nisland running smoothly,
+Dialogue: 0,0:20:43.91,0:20:46.83,Default,,0,0,0,,[Up and down]
+Dialogue: 0,0:20:46.83,0:20:48.87,Default,,0,0,0,,so they’ve clearly\Ngot the brains too.
+Dialogue: 0,0:20:51.67,0:20:53.71,Default,,0,0,0,,Thank you very much.
+Dialogue: 0,0:20:55.67,0:20:57.63,Default,,0,0,0,,That’s true power and talent.
+Dialogue: 0,0:21:04.18,0:21:06.10,Default,,0,0,0,,- Fish!\N- Eat, eat!
+Dialogue: 0,0:21:06.27,0:21:07.02,Default,,0,0,0,,Help yourself!
+Dialogue: 0,0:21:07.48,0:21:09.65,Default,,0,0,0,,Bath time is 10\Nminutes per person!
+Dialogue: 0,0:21:09.85,0:21:11.77,Default,,0,0,0,,Strict school trip rules, huh?
+Dialogue: 0,0:21:12.27,0:21:16.11,Default,,0,0,0,,Men, first floor. Ladies,\Nplease head upstairs.
+Dialogue: 0,0:21:16.24,0:21:17.28,Default,,0,0,0,,Sorry, Kyo-chan.
+Dialogue: 0,0:21:17.32,0:21:21.24,Default,,0,0,0,,I wanted to give your\Nfamily one room, but...
+Dialogue: 0,0:21:21.49,0:21:22.41,Default,,0,0,0,,No worries at all.
+Dialogue: 0,0:21:22.74,0:21:25.28,Default,,0,0,0,,Then Toshiro-san, we’re\Nsleeping apart tonight.
+Dialogue: 0,0:21:26.08,0:21:26.79,Default,,0,0,0,,Oh, right—
+Dialogue: 0,0:21:27.33,0:21:28.37,Default,,0,0,0,,Yaeko-chan, um—
+Dialogue: 0,0:21:28.54,0:21:31.58,Default,,0,0,0,,Sorry if this is\Nout of line, but...
+Dialogue: 0,0:21:32.38,0:21:34.01,Default,,0,0,0,,That Mori-kun from the festival—
+Dialogue: 0,0:21:34.13,0:21:36.47,Default,,0,0,0,,is he... okay?
+Dialogue: 0,0:21:36.88,0:21:37.46,Default,,0,0,0,,Huh?
+Dialogue: 0,0:21:38.17,0:21:40.51,Default,,0,0,0,,If nothing’s wrong, that’s good—
+Dialogue: 0,0:21:40.55,0:21:43.47,Default,,0,0,0,,but he just seemed\Nreally out of it.
+Dialogue: 0,0:21:44.10,0:21:45.02,Default,,0,0,0,,What did you see?
+Dialogue: 0,0:21:45.56,0:21:46.73,Default,,0,0,0,,I'm not sure...
+Dialogue: 0,0:21:48.02,0:21:49.11,Default,,0,0,0,,Please wait a moment.
+Dialogue: 0,0:21:52.44,0:21:56.99,Default,,0,0,0,,I don’t want this to cause any weird bias, but...
+Dialogue: 0,0:21:57.15,0:21:57.23,Default,,0,0,0,,[High school graduation photo album]
+Dialogue: 0,0:21:57.23,0:22:00.11,Default,,0,0,0,,[High school graduation photo album]\NJust to be clear, looks can be deceiving.
+Dialogue: 0,0:22:00.11,0:22:00.40,Default,,0,0,0,,[High school graduation photo album]
+Dialogue: 0,0:22:00.40,0:22:01.23,Default,,0,0,0,,[High school graduation photo album]\NBut you see, this is what Mori-kun looked like in high school.
+Dialogue: 0,0:22:01.24,0:22:04.24,Default,,0,0,0,,But you see, this is what Mori-kun looked like in high school.
+Dialogue: 0,0:22:12.79,0:22:16.13,Default,,0,0,0,,Hey. Tasteless.
+Dialogue: 0,0:22:16.13,0:22:19.97,Default,,0,0,0,,A faith vessel swarmed\Nwith conductors,
+Dialogue: 0,0:22:19.97,0:22:22.51,Default,,0,0,0,,ha—won't even bend.
+Dialogue: 0,0:22:23.43,0:22:27.73,Default,,0,0,0,,This town's nature just\Nempty boasts clashing.
+Dialogue: 0,0:22:27.76,0:22:28.85,Default,,0,0,0,,Ah, what should I do?
+Dialogue: 0,0:22:28.85,0:22:30.06,Default,,0,0,0,,Now that I see your true form—
+Dialogue: 0,0:22:30.06,0:22:32.40,Default,,0,0,0,,what's opened can't be shut,
+Dialogue: 0,0:22:32.44,0:22:34.32,Default,,0,0,0,,those days won't return.
+Dialogue: 0,0:22:34.31,0:22:36.02,Default,,0,0,0,,Between existence and illusion,
+Dialogue: 0,0:22:36.06,0:22:37.90,Default,,0,0,0,,still trapped in\Na sleeping home,
+Dialogue: 0,0:22:37.90,0:22:39.65,Default,,0,0,0,,prayers and souls never freed.
+Dialogue: 0,0:22:39.69,0:22:41.82,Default,,0,0,0,,A story too heavy for words.
+Dialogue: 0,0:22:48.66,0:22:52.21,Default,,0,0,0,,Fly, all jumbled up.
+Dialogue: 0,0:22:52.25,0:22:55.21,Default,,0,0,0,,Drenched in drunkenness,
+Dialogue: 0,0:22:55.21,0:22:57.71,Default,,0,0,0,,stumble beyond—
+Dialogue: 0,0:22:57.71,0:22:59.59,Default,,0,0,0,,Even the world's knights
+Dialogue: 0,0:22:59.59,0:23:03.55,Default,,0,0,0,,can't look away now,
+Dialogue: 0,0:23:03.59,0:23:04.76,Default,,0,0,0,,just grit your teeth.
+Dialogue: 0,0:23:04.80,0:23:06.84,Default,,0,0,0,,Everything, down to the heart,
+Dialogue: 0,0:23:06.85,0:23:09.69,Default,,0,0,0,,shattered beyond repair.
+Dialogue: 0,0:23:09.72,0:23:12.01,Default,,0,0,0,,Let's all fade away.
+Dialogue: 0,0:23:12.06,0:23:14.10,Default,,0,0,0,,Even a pathless illusion—
+Dialogue: 0,0:23:14.10,0:23:18.31,Default,,0,0,0,,I won't let go of your hand.
+Dialogue: 0,0:23:18.32,0:23:20.86,Default,,0,0,0,,Ah, how dull.
+Dialogue: 0,0:23:21.65,0:23:25.40,Default,,0,0,0,,A vessel stuffed\Nwith hollow landlords,
+Dialogue: 0,0:23:25.41,0:23:28.00,Default,,0,0,0,,ha—futile.
+Dialogue: 0,0:23:28.91,0:23:33.12,Default,,0,0,0,,This town's slope—where\Nprayers collide.
+Dialogue: 0,0:23:35.33,0:23:39.79,Default,,0,0,0,,[Episode 9: Love\Nof a great mother]
